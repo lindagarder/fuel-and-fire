@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fuel &amp; Fire — The 14-Day Energy Reset for High Performers</title>
+  <meta name="description" content="Build sustainable energy and unshakeable confidence through proven systems — not willpower. A 14-day performance nutrition and training program for women who lead.">
+  <meta name="keywords" content="energy reset, high performers, nutrition system, fitness program, women in tech, performance nutrition">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Fuel & Fire — The 14-Day Energy Reset for High Performers">
+  <meta property="og:description" content="Build sustainable energy and unshakeable confidence through proven systems — not willpower.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/og-image.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            coal: '#0A0A0B',
+            ink: '#111113',
+            slate: '#1A1A1F',
+            ash: '#2A2A32',
+            mist: '#8A8A9A',
+            cloud: '#C4C4D0',
+            ivory: '#F0EDE8',
+            cream: '#FAF8F5',
+            ember: '#E85D2A',
+            flame: '#F07B3F',
+            glow: '#FF9F5A',
+            blaze: '#FF6B35',
+            navy: '#0D1B2A',
+            deep: '#1B2D45',
+          },
+          fontFamily: {
+            sans: ['DM Sans', 'system-ui', 'sans-serif'],
+            serif: ['Instrument Serif', 'Georgia', 'serif'],
+          },
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Base resets */
+    * { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+    /* Noise texture overlay */
+    .noise::before {
+      content: '';
+      position: fixed;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 9999;
+      opacity: 0.4;
+    }
+
+    /* Hero gradient mesh */
+    .hero-glow {
+      background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(232,93,42,0.12) 0%, transparent 70%),
+                  radial-gradient(ellipse 60% 40% at 80% 20%, rgba(255,107,53,0.08) 0%, transparent 60%);
+    }
+
+    /* Accent line */
+    .accent-line {
+      background: linear-gradient(90deg, transparent, #E85D2A, #FF9F5A, #E85D2A, transparent);
+      height: 1px;
+    }
+
+    /* Scroll reveal animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+
+    /* CTA button glow */
+    .cta-btn {
+      background: linear-gradient(135deg, #E85D2A 0%, #FF6B35 50%, #F07B3F 100%);
+      box-shadow: 0 0 0 0 rgba(232,93,42,0), 0 4px 16px rgba(232,93,42,0.3);
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .cta-btn:hover {
+      box-shadow: 0 0 30px rgba(232,93,42,0.25), 0 8px 32px rgba(232,93,42,0.4);
+      transform: translateY(-2px);
+    }
+    .cta-btn:active {
+      transform: translateY(0);
+    }
+
+    /* Secondary CTA */
+    .cta-secondary {
+      border: 1px solid rgba(232,93,42,0.4);
+      transition: all 0.3s ease;
+    }
+    .cta-secondary:hover {
+      border-color: #E85D2A;
+      background: rgba(232,93,42,0.08);
+    }
+
+    /* Pillar cards */
+    .pillar-card {
+      background: linear-gradient(135deg, rgba(26,26,31,0.8) 0%, rgba(17,17,19,0.9) 100%);
+      border: 1px solid rgba(255,255,255,0.06);
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .pillar-card:hover {
+      border-color: rgba(232,93,42,0.3);
+      transform: translateY(-4px);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    }
+
+    /* Day cards */
+    .day-card {
+      background: rgba(26,26,31,0.5);
+      border: 1px solid rgba(255,255,255,0.04);
+      transition: all 0.3s ease;
+    }
+    .day-card:hover {
+      border-color: rgba(232,93,42,0.2);
+      background: rgba(26,26,31,0.8);
+    }
+
+    /* FAQ accordion */
+    .faq-item {
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1), padding 0.3s ease;
+    }
+    .faq-item.open .faq-answer {
+      max-height: 200px;
+      padding-bottom: 1.5rem;
+    }
+    .faq-item.open .faq-chevron {
+      transform: rotate(180deg);
+    }
+    .faq-chevron {
+      transition: transform 0.3s ease;
+    }
+
+    /* Geometric accents */
+    .geo-grid {
+      background-image:
+        linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+
+    /* Floating badge */
+    .tag {
+      background: rgba(232,93,42,0.1);
+      border: 1px solid rgba(232,93,42,0.25);
+      color: #FF9F5A;
+    }
+
+    /* Sticky mobile CTA */
+    .sticky-cta {
+      transform: translateY(100%);
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .sticky-cta.visible {
+      transform: translateY(0);
+    }
+
+    /* Check marks */
+    .check-item::before {
+      content: '';
+      display: inline-block;
+      width: 20px;
+      height: 20px;
+      min-width: 20px;
+      background: rgba(232,93,42,0.15);
+      border-radius: 50%;
+      margin-right: 12px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23FF6B35' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'%3E%3C/polyline%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: center;
+    }
+
+    /* Scrollbar styling */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #0A0A0B; }
+    ::-webkit-scrollbar-thumb { background: #2A2A32; border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: #3A3A42; }
+
+    /* Week tab animation */
+    .week-tab {
+      transition: all 0.3s ease;
+    }
+    .week-tab.active {
+      color: #FF6B35;
+      border-color: #E85D2A;
+    }
+  </style>
+</head>
+
+<body class="bg-coal text-cream font-sans noise">
+
+  <!-- ═══════════════════════════════════ NAV ═══════════════════════════════════ -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-coal/80 backdrop-blur-xl border-b border-white/[0.04]">
+    <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2">
+        <span class="text-lg font-bold tracking-tight text-cream">FUEL <span class="text-ember">&</span> FIRE</span>
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm text-mist">
+        <a href="#how-it-works" class="hover:text-cream transition-colors">How It Works</a>
+        <a href="#included" class="hover:text-cream transition-colors">What's Included</a>
+        <a href="#faq" class="hover:text-cream transition-colors">FAQ</a>
+      </div>
+      <a href="https://keeplifesimple.gumroad.com/l/14-day-energy-reset?wanted=true" class="cta-btn text-sm font-semibold text-white px-5 py-2.5 rounded-lg">
+        Get Started — $37
+      </a>
+    </div>
+  </nav>
+
+
+  <!-- ═══════════════════════════════════ HERO ═══════════════════════════════════ -->
+  <section class="hero-glow relative min-h-screen flex items-center pt-16">
+    <!-- Geometric grid background -->
+    <div class="absolute inset-0 geo-grid opacity-50"></div>
+
+    <!-- Decorative elements -->
+    <div class="absolute top-32 right-10 w-72 h-72 rounded-full bg-ember/[0.04] blur-3xl"></div>
+    <div class="absolute bottom-20 left-10 w-48 h-48 rounded-full bg-flame/[0.03] blur-3xl"></div>
+
+    <div class="relative max-w-4xl mx-auto px-5 py-24 md:py-32 text-center">
+      <!-- Tag -->
+      <div class="reveal inline-flex">
+        <span class="tag text-xs font-medium tracking-widest uppercase px-4 py-1.5 rounded-full mb-8 inline-block">
+          Performance Nutrition + Training
+        </span>
+      </div>
+
+      <!-- Headline -->
+      <h1 class="reveal reveal-delay-1 font-serif text-5xl sm:text-6xl md:text-7xl lg:text-8xl leading-[0.95] tracking-tight mb-6">
+        The 14-Day<br>
+        <span class="italic text-ember">Energy Reset</span><br>
+        <span class="text-mist text-4xl sm:text-5xl md:text-6xl lg:text-7xl">for High Performers</span>
+      </h1>
+
+      <!-- Subheadline -->
+      <p class="reveal reveal-delay-2 text-lg md:text-xl text-mist max-w-2xl mx-auto mb-10 leading-relaxed">
+        Build sustainable energy and unshakeable confidence through proven systems&nbsp;— not&nbsp;willpower.
+      </p>
+
+      <!-- CTA -->
+      <div class="reveal reveal-delay-3 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="https://keeplifesimple.gumroad.com/l/14-day-energy-reset?wanted=true" class="cta-btn text-white font-semibold text-lg px-10 py-4 rounded-xl w-full sm:w-auto">
+          Get Started for $37
+        </a>
+        <span class="text-sm text-mist">One-time payment · Instant access</span>
+      </div>
+
+      <!-- Social proof placeholder -->
+      <div class="reveal reveal-delay-4 mt-14 flex items-center justify-center gap-6 text-sm text-mist/70">
+        <span class="flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-ember" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+          Built on evidence-based nutrition science + functional fitness principles
+        </span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Accent divider -->
+  <div class="accent-line w-full"></div>
+
+
+  <!-- ═══════════════════════════════════ WHO THIS IS FOR ═══════════════════════════════════ -->
+  <section class="relative py-24 md:py-32">
+    <div class="max-w-3xl mx-auto px-5">
+      <div class="reveal">
+        <span class="tag text-xs font-medium tracking-widest uppercase px-3 py-1 rounded-full">
+          Is This You?
+        </span>
+      </div>
+
+      <h2 class="reveal reveal-delay-1 font-serif text-4xl md:text-5xl mt-6 mb-8 leading-tight">
+        Built for women who lead<br><span class="italic text-ember">with intensity</span>
+      </h2>
+
+      <div class="reveal reveal-delay-2 space-y-6 text-lg text-cloud/80 leading-relaxed">
+        <p>
+          You're in your 20s or 30s, building your career in a competitive field. You're ambitious and already proving yourself. But your energy is inconsistent — some days you're unstoppable, other days you're running on coffee and willpower.
+        </p>
+        <p>
+          You operate in high-stakes environments where showing up sharp matters. You know fitness and nutrition are part of performance, but most programs don't fit your reality. They're either overly complicated or dumbed down with "wellness" fluff you don't need.
+        </p>
+        <p class="text-cream font-medium">
+          You don't want balance. You want a system that works as hard as you do.
+        </p>
+        <p class="text-mist text-base border-l-2 border-ember/40 pl-5">
+          This is for women who build confidence through competence, not affirmations.
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════ WHAT YOU'LL ACHIEVE ═══════════════════════════════════ -->
+  <section class="relative py-24 md:py-32 bg-ink">
+    <div class="absolute inset-0 geo-grid opacity-30"></div>
+    <div class="relative max-w-5xl mx-auto px-5">
+
+      <div class="text-center mb-16">
+        <div class="reveal">
+          <span class="tag text-xs font-medium tracking-widest uppercase px-3 py-1 rounded-full">
+            The Outcome
+          </span>
+        </div>
+        <h2 class="reveal reveal-delay-1 font-serif text-4xl md:text-5xl mt-6 mb-4 leading-tight">
+          What you'll build in <span class="italic text-ember">14&nbsp;days</span>
+        </h2>
+        <p class="reveal reveal-delay-2 text-mist text-lg max-w-2xl mx-auto">
+          This isn't about weight loss or aesthetics. It's about sustainable energy and operational excellence for your body.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-4 max-w-4xl mx-auto">
+        <div class="reveal day-card rounded-xl p-6 flex gap-4">
+          <div class="w-10 h-10 min-w-[40px] rounded-lg bg-ember/10 flex items-center justify-center text-ember text-lg">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <div>
+            <h3 class="font-semibold text-cream mb-1">Performance nutrition habits</h3>
+            <p class="text-sm text-mist leading-relaxed">Fuel actual performance, not just fit some influencer's macros</p>
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-1 day-card rounded-xl p-6 flex gap-4">
+          <div class="w-10 h-10 min-w-[40px] rounded-lg bg-ember/10 flex items-center justify-center text-ember">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <div>
+            <h3 class="font-semibold text-cream mb-1">Training that fits your schedule</h3>
+            <p class="text-sm text-mist leading-relaxed">20-30 minutes per day that builds real strength</p>
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-2 day-card rounded-xl p-6 flex gap-4">
+          <div class="w-10 h-10 min-w-[40px] rounded-lg bg-ember/10 flex items-center justify-center text-ember">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+          </div>
+          <div>
+            <h3 class="font-semibold text-cream mb-1">Data-driven optimization</h3>
+            <p class="text-sm text-mist leading-relaxed">Track what matters, optimize based on evidence — not guesswork</p>
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-3 day-card rounded-xl p-6 flex gap-4">
+          <div class="w-10 h-10 min-w-[40px] rounded-lg bg-ember/10 flex items-center justify-center text-ember">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <div>
+            <h3 class="font-semibold text-cream mb-1">Discipline that compounds</h3>
+            <p class="text-sm text-mist leading-relaxed">The kind that makes everything else in your life easier</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal text-center mt-10">
+        <p class="text-mist mb-8 max-w-xl mx-auto">
+          You'll finish with concrete data on what works for <em>your</em> body, a repeatable system, and the confidence that comes from keeping promises to yourself.
+        </p>
+        <a href="https://keeplifesimple.gumroad.com/l/14-day-energy-reset?wanted=true" class="cta-btn inline-block text-white font-semibold px-8 py-3.5 rounded-xl">
+          Get Started for $37
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════ HOW IT WORKS — 3 PILLARS ═══════════════════════════════════ -->
+  <section id="how-it-works" class="relative py-24 md:py-32">
+    <div class="max-w-6xl mx-auto px-5">
+
+      <div class="text-center mb-16">
+        <div class="reveal">
+          <span class="tag text-xs font-medium tracking-widest uppercase px-3 py-1 rounded-full">
+            The System
+          </span>
+        </div>
+        <h2 class="reveal reveal-delay-1 font-serif text-4xl md:text-5xl mt-6 mb-4 leading-tight">
+          Three pillars.<br><span class="italic text-ember">One system.</span>
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Pillar 1: Nutrition -->
+        <div class="reveal pillar-card rounded-2xl p-8 relative overflow-hidden group">
+          <div class="absolute top-0 left-0 w-full h-[2px] bg-gradient-to-r from-transparent via-ember/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+          <div class="text-ember font-mono text-sm tracking-widest mb-4">01</div>
+          <h3 class="font-serif text-2xl mb-3">Nutrition</h3>
+          <p class="text-mist leading-relaxed text-[15px]">
+            Science-backed eating habits using an evidence-based plate method. No counting calories, no weighing food. A simple, portable system that works when you're busy.
+          </p>
+        </div>
+
+        <!-- Pillar 2: Training -->
+        <div class="reveal reveal-delay-1 pillar-card rounded-2xl p-8 relative overflow-hidden group">
+          <div class="absolute top-0 left-0 w-full h-[2px] bg-gradient-to-r from-transparent via-ember/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+          <div class="text-ember font-mono text-sm tracking-widest mb-4">02</div>
+          <h3 class="font-serif text-2xl mb-3">Training</h3>
+          <p class="text-mist leading-relaxed text-[15px]">
+            Functional fitness workouts based on proven training principles. 20-30 minutes per day. Bodyweight-focused with optional equipment. Build real strength and work capacity.
+          </p>
+        </div>
+
+        <!-- Pillar 3: Tracking -->
+        <div class="reveal reveal-delay-2 pillar-card rounded-2xl p-8 relative overflow-hidden group">
+          <div class="absolute top-0 left-0 w-full h-[2px] bg-gradient-to-r from-transparent via-ember/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+          <div class="text-ember font-mono text-sm tracking-widest mb-4">03</div>
+          <h3 class="font-serif text-2xl mb-3">Tracking</h3>
+          <p class="text-mist leading-relaxed text-[15px]">
+            Energy monitoring and performance data. Track what matters, spot patterns, optimize based on evidence. Your body tells you what works — you just need to listen.
+          </p>
+        </div>
+      </div>
+
+      <!-- Structure -->
+      <div class="mt-16 max-w-3xl mx-auto">
+        <div class="reveal grid md:grid-cols-2 gap-6">
+          <div class="day-card rounded-xl p-6">
+            <div class="text-ember text-xs font-bold tracking-widest uppercase mb-2">Week 1</div>
+            <h4 class="font-semibold text-lg mb-2">Foundation</h4>
+            <p class="text-sm text-mist leading-relaxed">Establish baseline habits and start collecting data. Build your system from the ground up.</p>
+          </div>
+          <div class="day-card rounded-xl p-6">
+            <div class="text-ember text-xs font-bold tracking-widest uppercase mb-2">Week 2</div>
+            <h4 class="font-semibold text-lg mb-2">Optimization</h4>
+            <p class="text-sm text-mist leading-relaxed">Use Week 1 data to refine your approach and build your personal operating playbook.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════ WEEK BREAKDOWN ═══════════════════════════════════ -->
+  <section class="relative py-24 md:py-32 bg-ink">
+    <div class="absolute inset-0 geo-grid opacity-20"></div>
+    <div class="relative max-w-5xl mx-auto px-5">
+
+      <div class="text-center mb-14">
+        <div class="reveal">
+          <span class="tag text-xs font-medium tracking-widest uppercase px-3 py-1 rounded-full">
+            Day by Day
+          </span>
+        </div>
+        <h2 class="reveal reveal-delay-1 font-serif text-4xl md:text-5xl mt-6 mb-4 leading-tight">
+          14 days of <span class="italic text-ember">structured progress</span>
+        </h2>
+        <p class="reveal reveal-delay-2 text-mist max-w-xl mx-auto">
+          Each day includes nutrition guidance, a structured workout, a performance principle, and tracking prompts.
+        </p>
+      </div>
+
+      <!-- Week Tabs -->
+      <div class="reveal flex justify-center gap-4 mb-10">
+        <button onclick="showWeek(1)" id="week1-tab" class="week-tab active text-sm font-semibold px-5 py-2 rounded-lg border border-ember text-ember">
+          Week 1: Foundation
+        </button>
+        <button onclick="showWeek(2)" id="week2-tab" class="week-tab text-sm font-semibold px-5 py-2 rounded-lg border border-ash text-mist">
+          Week 2: Optimization
+        </button>
+      </div>
+
+      <!-- Week 1 -->
+      <div id="week1" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        <div class="reveal day-card rounded-xl p-5 flex gap-4">
+          <span class="text-ember font-mono text-sm font-bold mt-0.5">01</span>
+          <div>
+            <h4 class="font-medium text-cream text-sm mb-1">The System Starts Here</h4>
+            <p class="text-xs text-mist leading-relaxed">Baseline assessment, movement foundations, and your first data points</p>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-1 day-card rounded-xl p-5 flex gap-4">
+          <span class="text-ember font-mono text-sm font-bold mt-0.5">02</span>
+          <div>
+            <h4 class="font-medium text-cream text-sm mb-1">Fuel Like an Operator</h4>
+            <p class="text-xs text-mist leading-relaxed">Learn the plate method and fundamental movement patterns</p>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-2 day-card rounded-xl p-5 flex gap-4">
+          <span class="text-ember font-mono text-sm font-bold mt-0.5">03</span>
+          <div>
+            <h4 class="font-medium text-cream text-sm mb-1">Build Your Morning System</h4>
+            <p class="text-xs text-mist leading-relaxed">Morning nutrition strategy and your first real AMRAP workout</p>
+          </div>
+        </div>
+        <div class="reveal day-card rounded-xl p-5 flex gap-4">
+          <span class="text-ember font-mono text-sm font-bold mt-0.5">04</span>
+          <div>
+            <h4 class="font-medium text-cream text-sm mb-1">Recovery Is Performance</h4>
+            <p class="text-xs text-mist leading-relaxed">Hydration protocol, sleep nutrition, and active recovery</p>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-1 day-card rounded-xl p-5 flex gap-4">
+          <span class="text-ember font-mono text-sm font-bold mt-0.5">05</span>
+          <div>
+            <h4 class="font-medium text-cream text-sm mb-1">Prep Like a Pro</h4>
+            <p class="text-xs text-mist leading-relaxed">Meal prep basics and strength foundation workouts</p>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-2 day-card rounded-xl p-5 flex gap-4">
+          <span class="text-ember font-mono text-sm font-bold mt-0.5">06</span>
+          <div>
+            <h4 class="font-medium text-cream text-sm mb-1">The Power Hour</h4>
+            <p class="text-xs text-mist leading-relaxed">Pre/post workout nutrition timing and intensity increase</p>
+          </div>
+        </div>
+        <div class="reveal day-card rounded-xl p-5 flex gap-4 sm:col-span-2 lg:col-span-3">
+          <span class="text-ember font-mono text-sm font-bold mt-0.5">07</span>
+          <div>
+            <h4 class="font-medium text-cream text-sm mb-1">Weekly Reset</h4>
+            <p class="text-xs text-mist leading-relaxed">Review your data, spot patterns, retest Day 1 benchmarks, and adjust for Week 2</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Week 2 -->
+      <div id="week2" class="hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        <div class="reveal day-card rounded-xl p-5 flex gap-4">
+          <span class="text-ember font-mono text-sm font-bold mt-0.5">08</span>
+          <div>
+            <h4 class="font-medium text-cream text-sm mb-1">Level Up Your Plate</h4>
+            <p class="text-xs text-mist leading-relaxed">Carb timing for performance and new movement patterns</p>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-1 day-card rounded-xl p-5 flex gap-4">
+          <span class="text-ember font-mono text-sm font-bold mt-0.5">09</span>
+          <div>
+            <h4 class="font-medium text-cream text-sm mb-1">Stress-Proof Your Nutrition</h4>
+            <p class="text-xs text-mist leading-relaxed">Emergency meal options for chaotic days + HIIT training</p>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-2 day-card rounded-xl p-5 flex gap-4">
+          <span class="text-ember font-mono text-sm font-bold mt-0.5">10</span>
+          <div>
+            <h4 class="font-medium text-cream text-sm mb-1">The Compound Effect</h4>
+            <p class="text-xs text-mist leading-relaxed">Protein optimization and full-body strength training</p>
+          </div>
+        </div>
+        <div class="reveal day-card rounded-xl p-5 flex gap-4">
+          <span class="text-ember font-mono text-sm font-bold mt-0.5">11</span>
+          <div>
+            <h4 class="font-medium text-cream text-sm mb-1">Social Situations</h4>
+            <p class="text-xs text-mist leading-relaxed">Navigate dinners and drinks without derailing your system</p>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-1 day-card rounded-xl p-5 flex gap-4">
+          <span class="text-ember font-mono text-sm font-bold mt-0.5">12</span>
+          <div>
+            <h4 class="font-medium text-cream text-sm mb-1">Energy Mapping</h4>
+            <p class="text-xs text-mist leading-relaxed">Connect food choices to performance with your data</p>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-2 day-card rounded-xl p-5 flex gap-4">
+          <span class="text-ember font-mono text-sm font-bold mt-0.5">13</span>
+          <div>
+            <h4 class="font-medium text-cream text-sm mb-1">Build Your Playbook</h4>
+            <p class="text-xs text-mist leading-relaxed">Create your personal go-to meals list + final challenge workout</p>
+          </div>
+        </div>
+        <div class="reveal day-card rounded-xl p-5 flex gap-4 sm:col-span-2 lg:col-span-3">
+          <span class="text-ember font-mono text-sm font-bold mt-0.5">14</span>
+          <div>
+            <h4 class="font-medium text-cream text-sm mb-1">The Real Beginning</h4>
+            <p class="text-xs text-mist leading-relaxed">Celebrate your benchmarks, review 14 days of data, and plan your system going forward</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="reveal text-center mt-12">
+        <a href="https://keeplifesimple.gumroad.com/l/14-day-energy-reset?wanted=true" class="cta-btn inline-block text-white font-semibold px-8 py-3.5 rounded-xl">
+          Get Started for $37
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════ WHAT'S INCLUDED ═══════════════════════════════════ -->
+  <section id="included" class="relative py-24 md:py-32">
+    <div class="max-w-4xl mx-auto px-5">
+
+      <div class="text-center mb-16">
+        <div class="reveal">
+          <span class="tag text-xs font-medium tracking-widest uppercase px-3 py-1 rounded-full">
+            What You Get
+          </span>
+        </div>
+        <h2 class="reveal reveal-delay-1 font-serif text-4xl md:text-5xl mt-6 mb-4 leading-tight">
+          Everything in one<br><span class="italic text-ember">Notion template</span>
+        </h2>
+        <p class="reveal reveal-delay-2 text-mist max-w-xl mx-auto">
+          Purchase, duplicate to your workspace, start Day 1. That simple.
+        </p>
+      </div>
+
+      <div class="reveal max-w-2xl mx-auto space-y-4">
+        <div class="check-item flex items-start text-cloud leading-relaxed">
+          14 days of structured content — nutrition, workouts, and performance principles
+        </div>
+        <div class="check-item flex items-start text-cloud leading-relaxed">
+          Energy tracking system to identify your personal patterns
+        </div>
+        <div class="check-item flex items-start text-cloud leading-relaxed">
+          Quick reference meals guide with 10+ easy, performance-focused options
+        </div>
+        <div class="check-item flex items-start text-cloud leading-relaxed">
+          Workout progressions with form cues and scaling options
+        </div>
+        <div class="check-item flex items-start text-cloud leading-relaxed">
+          Confidence Through Systems framework
+        </div>
+        <div class="check-item flex items-start text-cloud leading-relaxed">
+          Personal meal planning templates
+        </div>
+        <div class="check-item flex items-start text-cloud leading-relaxed">
+          Progress tracking and benchmarks to measure what matters
+        </div>
+      </div>
+
+      <!-- Delivery flow -->
+      <div class="reveal mt-14 flex flex-col sm:flex-row items-center justify-center gap-3 text-sm text-mist">
+        <span class="bg-ash/50 px-4 py-2 rounded-lg">Purchase</span>
+        <svg class="w-4 h-4 text-ember hidden sm:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        <span class="sm:hidden text-ember">↓</span>
+        <span class="bg-ash/50 px-4 py-2 rounded-lg">Get template link</span>
+        <svg class="w-4 h-4 text-ember hidden sm:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        <span class="sm:hidden text-ember">↓</span>
+        <span class="bg-ash/50 px-4 py-2 rounded-lg">Duplicate to Notion</span>
+        <svg class="w-4 h-4 text-ember hidden sm:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        <span class="sm:hidden text-ember">↓</span>
+        <span class="bg-ash/50 px-4 py-2 rounded-lg">Start Day 1</span>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Accent divider -->
+  <div class="accent-line w-full"></div>
+
+
+  <!-- ═══════════════════════════════════ WHY DIFFERENT ═══════════════════════════════════ -->
+  <section class="relative py-24 md:py-32">
+    <div class="max-w-5xl mx-auto px-5">
+
+      <div class="grid md:grid-cols-2 gap-16 items-start">
+        <div>
+          <div class="reveal">
+            <span class="tag text-xs font-medium tracking-widest uppercase px-3 py-1 rounded-full">
+              Why This Works
+            </span>
+          </div>
+          <h2 class="reveal reveal-delay-1 font-serif text-4xl md:text-5xl mt-6 mb-6 leading-tight">
+            Systems beat<br><span class="italic text-ember">willpower</span>
+          </h2>
+          <p class="reveal reveal-delay-2 text-mist leading-relaxed mb-8">
+            Most programs rely on motivation. Motivation fades after Day 3. This builds systems that run whether you feel like it or not.
+          </p>
+        </div>
+
+        <div class="space-y-6">
+          <div class="reveal day-card rounded-xl p-6">
+            <h4 class="font-semibold text-cream mb-2 flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-ember"></span>
+              Not a meal plan
+            </h4>
+            <p class="text-sm text-mist leading-relaxed">A framework you can use forever. The plate method adapts to any situation — restaurants, airports, busy Tuesdays.</p>
+          </div>
+          <div class="reveal reveal-delay-1 day-card rounded-xl p-6">
+            <h4 class="font-semibold text-cream mb-2 flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-ember"></span>
+              Not a workout program
+            </h4>
+            <p class="text-sm text-mist leading-relaxed">Movement principles you can adapt. Build real strength in 20-30 minutes with progressive, scalable workouts.</p>
+          </div>
+          <div class="reveal reveal-delay-2 day-card rounded-xl p-6">
+            <h4 class="font-semibold text-cream mb-2 flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-ember"></span>
+              Not motivation
+            </h4>
+            <p class="text-sm text-mist leading-relaxed">Systems that work whether you feel like it or not. Remove decisions from your tired future self.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quote -->
+      <div class="reveal mt-16 text-center">
+        <blockquote class="font-serif text-2xl md:text-3xl text-cream/90 max-w-3xl mx-auto leading-snug">
+          Confidence comes from proof. Proof comes from consistent execution. Execution comes from <span class="italic text-ember">good systems.</span>
+        </blockquote>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════ CREDENTIALS ═══════════════════════════════════ -->
+  <section class="relative py-24 md:py-32 bg-ink">
+    <div class="max-w-4xl mx-auto px-5 text-center">
+
+      <div class="reveal">
+        <span class="tag text-xs font-medium tracking-widest uppercase px-3 py-1 rounded-full">
+          Built on Proven Science
+        </span>
+      </div>
+      <h2 class="reveal reveal-delay-1 font-serif text-4xl md:text-5xl mt-6 mb-12 leading-tight">
+        Not theory. Not trends.<br><span class="italic text-ember">Proven systems.</span>
+      </h2>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="reveal pillar-card rounded-2xl p-8 text-left">
+          <div class="text-ember text-3xl font-serif italic mb-3">EN</div>
+          <h4 class="font-semibold text-cream mb-2">Evidence-Based Nutrition</h4>
+          <p class="text-sm text-mist leading-relaxed">Science-backed portion control and habit building used by leading nutrition coaches worldwide</p>
+        </div>
+        <div class="reveal reveal-delay-1 pillar-card rounded-2xl p-8 text-left">
+          <div class="text-ember text-3xl font-serif italic mb-3">FF</div>
+          <h4 class="font-semibold text-cream mb-2">Functional Fitness</h4>
+          <p class="text-sm text-mist leading-relaxed">Proven training principles focused on real-world strength and work capacity</p>
+        </div>
+        <div class="reveal reveal-delay-2 pillar-card rounded-2xl p-8 text-left">
+          <div class="text-ember text-3xl font-serif italic mb-3">20+</div>
+          <h4 class="font-semibold text-cream mb-2">Years of Experience</h4>
+          <p class="text-sm text-mist leading-relaxed">Tested across diverse environments and high-performance international contexts</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════ FAQ ═══════════════════════════════════ -->
+  <section id="faq" class="relative py-24 md:py-32">
+    <div class="max-w-3xl mx-auto px-5">
+
+      <div class="text-center mb-14">
+        <div class="reveal">
+          <span class="tag text-xs font-medium tracking-widest uppercase px-3 py-1 rounded-full">
+            FAQ
+          </span>
+        </div>
+        <h2 class="reveal reveal-delay-1 font-serif text-4xl md:text-5xl mt-6 leading-tight">
+          Questions
+        </h2>
+      </div>
+
+      <div class="reveal space-y-0">
+        <div class="faq-item py-5 cursor-pointer" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between">
+            <h4 class="font-medium text-cream pr-4">Do I need equipment?</h4>
+            <svg class="faq-chevron w-5 h-5 text-mist min-w-[20px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </div>
+          <div class="faq-answer text-sm text-mist leading-relaxed">
+            Most workouts use just bodyweight. Optional: dumbbells, resistance bands. Everything can be scaled to what you have access to.
+          </div>
+        </div>
+
+        <div class="faq-item py-5 cursor-pointer" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between">
+            <h4 class="font-medium text-cream pr-4">Do I need gym access?</h4>
+            <svg class="faq-chevron w-5 h-5 text-mist min-w-[20px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </div>
+          <div class="faq-answer text-sm text-mist leading-relaxed">
+            No. All workouts can be done at home in 20-30 minutes.
+          </div>
+        </div>
+
+        <div class="faq-item py-5 cursor-pointer" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between">
+            <h4 class="font-medium text-cream pr-4">I've never used Notion before. Is that a problem?</h4>
+            <svg class="faq-chevron w-5 h-5 text-mist min-w-[20px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </div>
+          <div class="faq-answer text-sm text-mist leading-relaxed">
+            No. Notion is free and intuitive. The template is ready to use — just duplicate and start. No setup required.
+          </div>
+        </div>
+
+        <div class="faq-item py-5 cursor-pointer" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between">
+            <h4 class="font-medium text-cream pr-4">What if I miss a day?</h4>
+            <svg class="faq-chevron w-5 h-5 text-mist min-w-[20px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </div>
+          <div class="faq-answer text-sm text-mist leading-relaxed">
+            Just pick up where you left off. The system is designed for real life, not perfection.
+          </div>
+        </div>
+
+        <div class="faq-item py-5 cursor-pointer" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between">
+            <h4 class="font-medium text-cream pr-4">Is this a meal plan?</h4>
+            <svg class="faq-chevron w-5 h-5 text-mist min-w-[20px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </div>
+          <div class="faq-answer text-sm text-mist leading-relaxed">
+            No. It's a framework (the plate method) that teaches you to build your own meals based on what you like and what's available.
+          </div>
+        </div>
+
+        <div class="faq-item py-5 cursor-pointer" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between">
+            <h4 class="font-medium text-cream pr-4">I'm not trying to lose weight. Is this still for me?</h4>
+            <svg class="faq-chevron w-5 h-5 text-mist min-w-[20px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </div>
+          <div class="faq-answer text-sm text-mist leading-relaxed">
+            Yes. This is about energy, performance, and building systems — not weight loss or aesthetics.
+          </div>
+        </div>
+
+        <div class="faq-item py-5 cursor-pointer" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between">
+            <h4 class="font-medium text-cream pr-4">Can I do this if I'm a beginner?</h4>
+            <svg class="faq-chevron w-5 h-5 text-mist min-w-[20px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </div>
+          <div class="faq-answer text-sm text-mist leading-relaxed">
+            Yes. Everything includes modifications and progressions. Start where you are.
+          </div>
+        </div>
+
+        <div class="faq-item py-5 cursor-pointer" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between">
+            <h4 class="font-medium text-cream pr-4">What happens after 14 days?</h4>
+            <svg class="faq-chevron w-5 h-5 text-mist min-w-[20px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </div>
+          <div class="faq-answer text-sm text-mist leading-relaxed">
+            You'll have a system you can repeat, refine, and build on. Week 3+ is yours to design based on what you learned.
+          </div>
+        </div>
+
+        <div class="faq-item py-5 cursor-pointer" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between">
+            <h4 class="font-medium text-cream pr-4">Is there a refund policy?</h4>
+            <svg class="faq-chevron w-5 h-5 text-mist min-w-[20px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </div>
+          <div class="faq-answer text-sm text-mist leading-relaxed">
+            Yes. If you complete the first 7 days and genuinely feel this didn't help, email for a full refund.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════ PRICING ═══════════════════════════════════ -->
+  <section id="pricing" class="relative py-24 md:py-32 bg-ink">
+    <div class="absolute inset-0 hero-glow"></div>
+    <div class="relative max-w-3xl mx-auto px-5 text-center">
+
+      <div class="reveal">
+        <span class="tag text-xs font-medium tracking-widest uppercase px-3 py-1 rounded-full">
+          Get Started
+        </span>
+      </div>
+
+      <h2 class="reveal reveal-delay-1 font-serif text-4xl md:text-6xl mt-6 mb-4 leading-tight">
+        The 14-Day<br><span class="italic text-ember">Energy Reset</span>
+      </h2>
+
+      <!-- Price card -->
+      <div class="reveal reveal-delay-2 mt-10 pillar-card rounded-3xl p-10 md:p-14 max-w-lg mx-auto text-center relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-[2px] bg-gradient-to-r from-transparent via-ember to-transparent"></div>
+
+        <div class="text-6xl font-bold text-cream mb-2">$37</div>
+        <p class="text-mist mb-8">One-time payment · Own it forever</p>
+
+        <div class="space-y-3 text-left max-w-xs mx-auto mb-10">
+          <div class="check-item flex items-start text-cloud text-sm leading-relaxed">
+            Complete 14-day Notion template
+          </div>
+          <div class="check-item flex items-start text-cloud text-sm leading-relaxed">
+            Energy tracking system
+          </div>
+          <div class="check-item flex items-start text-cloud text-sm leading-relaxed">
+            Workout progressions with form cues
+          </div>
+          <div class="check-item flex items-start text-cloud text-sm leading-relaxed">
+            Meal planning guide + quick reference meals
+          </div>
+          <div class="check-item flex items-start text-cloud text-sm leading-relaxed">
+            Instant access
+          </div>
+        </div>
+
+        <a href="https://keeplifesimple.gumroad.com/l/14-day-energy-reset?wanted=true" class="cta-btn block text-white font-semibold text-lg px-10 py-4 rounded-xl">
+          Get Started for $37
+        </a>
+
+        <p class="text-xs text-mist mt-4">7-day refund guarantee if you do the work</p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════ EMAIL CAPTURE ═══════════════════════════════════ -->
+  <section class="relative py-16 border-t border-white/[0.04]">
+    <div class="max-w-xl mx-auto px-5 text-center">
+      <p class="reveal text-mist text-sm mb-4">Want updates on future programs and resources?</p>
+      <form class="reveal reveal-delay-1 flex gap-3 max-w-md mx-auto" onsubmit="return false;">
+        <input
+          type="email"
+          placeholder="Your email"
+          class="flex-1 bg-slate border border-ash rounded-lg px-4 py-3 text-cream text-sm placeholder-mist/50 focus:outline-none focus:border-ember/50 transition-colors"
+        >
+        <button type="submit" class="cta-secondary text-ember font-medium text-sm px-6 py-3 rounded-lg">
+          Subscribe
+        </button>
+      </form>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════ FOOTER ═══════════════════════════════════ -->
+  <footer class="border-t border-white/[0.04] py-12">
+    <div class="max-w-6xl mx-auto px-5">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div>
+          <span class="text-lg font-bold tracking-tight text-cream">FUEL <span class="text-ember">&</span> FIRE</span>
+          <p class="text-xs text-mist mt-1">Performance nutrition and training for women who lead</p>
+        </div>
+
+        <div class="flex items-center gap-6 text-sm text-mist">
+          <a href="#how-it-works" class="hover:text-cream transition-colors">How It Works</a>
+          <a href="#included" class="hover:text-cream transition-colors">What's Included</a>
+          <a href="#faq" class="hover:text-cream transition-colors">FAQ</a>
+          <a href="mailto:keeplifesimple.templates@gmail.com" class="hover:text-cream transition-colors">Contact</a>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-6 border-t border-white/[0.04] flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-mist/60">
+        <p>&copy; 2026 Fuel &amp; Fire. All rights reserved.</p>
+        <div class="flex gap-4">
+          <a href="#" class="hover:text-mist transition-colors">Terms of Service</a>
+          <a href="#" class="hover:text-mist transition-colors">Privacy Policy</a>
+          <a href="#" class="hover:text-mist transition-colors">Refund Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ═══════════════════════════════════ STICKY MOBILE CTA ═══════════════════════════════════ -->
+  <div id="stickyCta" class="sticky-cta fixed bottom-0 left-0 right-0 z-50 bg-coal/95 backdrop-blur-xl border-t border-white/[0.06] p-3 md:hidden">
+    <a href="https://keeplifesimple.gumroad.com/l/14-day-energy-reset?wanted=true" class="cta-btn block text-center text-white font-semibold py-3.5 rounded-xl">
+      Get Started for $37
+    </a>
+  </div>
+
+
+  <!-- ═══════════════════════════════════ SCRIPTS ═══════════════════════════════════ -->
+  <script>
+    // Scroll reveal with IntersectionObserver
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // FAQ accordion
+    function toggleFaq(item) {
+      const isOpen = item.classList.contains('open');
+      // Close all
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      // Toggle clicked
+      if (!isOpen) item.classList.add('open');
+    }
+
+    // Week tabs
+    function showWeek(week) {
+      document.getElementById('week1').classList.toggle('hidden', week !== 1);
+      document.getElementById('week2').classList.toggle('hidden', week !== 2);
+      document.getElementById('week1-tab').classList.toggle('active', week === 1);
+      document.getElementById('week2-tab').classList.toggle('active', week === 2);
+
+      if (week === 1) {
+        document.getElementById('week1-tab').classList.replace('border-ash', 'border-ember');
+        document.getElementById('week1-tab').classList.replace('text-mist', 'text-ember');
+        document.getElementById('week2-tab').classList.replace('border-ember', 'border-ash');
+        document.getElementById('week2-tab').classList.replace('text-ember', 'text-mist');
+      } else {
+        document.getElementById('week2-tab').classList.replace('border-ash', 'border-ember');
+        document.getElementById('week2-tab').classList.replace('text-mist', 'text-ember');
+        document.getElementById('week1-tab').classList.replace('border-ember', 'border-ash');
+        document.getElementById('week1-tab').classList.replace('text-ember', 'text-mist');
+      }
+
+      // Re-observe reveal elements in the newly shown week
+      document.querySelectorAll(`#week${week} .reveal`).forEach(el => {
+        el.classList.remove('visible');
+        observer.observe(el);
+      });
+    }
+
+    // Sticky mobile CTA — show after scrolling past hero
+    const stickyCta = document.getElementById('stickyCta');
+    const heroObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        stickyCta.classList.toggle('visible', !entry.isIntersecting);
+      });
+    }, { threshold: 0 });
+    heroObserver.observe(document.querySelector('section'));
+
+    // Smooth scroll offset for fixed nav
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          const offset = 80;
+          const pos = target.getBoundingClientRect().top + window.pageYOffset - offset;
+          window.scrollTo({ top: pos, behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

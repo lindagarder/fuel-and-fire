@@ -664,6 +664,70 @@
   </section>
 
 
+  <!-- ═══════════════════════════════════ TEMPLATE PREVIEW ═══════════════════════════════════ -->
+  <section class="relative py-24 md:py-32 bg-ink">
+    <div class="absolute inset-0 geo-grid opacity-20"></div>
+    <div class="relative max-w-6xl mx-auto px-5">
+
+      <div class="text-center mb-10">
+        <div class="reveal">
+          <span class="tag text-xs font-medium tracking-widest uppercase px-3 py-1 rounded-full">
+            Inside the Template
+          </span>
+        </div>
+        <h2 class="reveal reveal-delay-1 font-serif text-3xl md:text-4xl mt-5 mb-3 leading-tight">
+          A complete system, <span class="italic text-ember">ready to use</span>
+        </h2>
+        <p class="reveal reveal-delay-2 text-mist text-sm max-w-xl mx-auto">
+          Your Notion workspace comes fully structured. Here's a look at the welcome page and a sample day.
+        </p>
+      </div>
+
+      <!-- Screenshot carousel / gallery -->
+      <div class="reveal">
+        <!-- Tab buttons -->
+        <div class="flex justify-center gap-3 mb-6">
+          <button onclick="showPreview(0)" id="prev-tab-0" class="preview-tab active text-xs font-medium px-4 py-2 rounded-lg border border-ember text-ember transition-all">
+            Program Overview
+          </button>
+          <button onclick="showPreview(1)" id="prev-tab-1" class="preview-tab text-xs font-medium px-4 py-2 rounded-lg border border-ash text-mist transition-all">
+            Sample Day (Day 2)
+          </button>
+        </div>
+
+        <!-- Preview images -->
+        <div class="relative max-w-2xl mx-auto">
+          <div class="preview-img-wrap rounded-2xl overflow-hidden border border-white/[0.06] shadow-2xl shadow-black/40 max-h-[600px] overflow-y-auto" style="scrollbar-width: thin; scrollbar-color: #2A2A32 transparent;">
+            <!-- Welcome Page: overview + structure -->
+            <div id="preview-img-0" class="preview-img block">
+              <img src="images/Program overview.png" alt="Fuel & Fire Notion template — program overview" class="w-full block">
+              <img src="images/14-Day Structure.png" alt="Fuel & Fire Notion template — 14-day structure" class="w-full block">
+            </div>
+            <!-- Sample Day: nutrition + workout + principle + tracking -->
+            <div id="preview-img-1" class="preview-img hidden">
+              <img src="images/Daily Nutrition Guidance.png" alt="Fuel & Fire Notion template — Day 2 nutrition" class="w-full block">
+              <img src="images/Daily Workout.png" alt="Fuel & Fire Notion template — Day 2 workout" class="w-full block">
+              <img src="images/Daily Performance Principle.png" alt="Fuel & Fire Notion template — Day 2 performance principle" class="w-full block">
+              <img src="images/Daily tracking.png" alt="Fuel & Fire Notion template — Day 2 tracking" class="w-full block">
+            </div>
+          </div>
+
+          <!-- Caption -->
+          <div class="mt-4 text-center">
+            <p id="preview-caption-0" class="preview-caption text-xs text-mist">
+              <span class="text-cream font-medium">Program overview</span> — 14-day structure and all resources in one place
+            </p>
+            <p id="preview-caption-1" class="preview-caption text-xs text-mist hidden">
+              <span class="text-cream font-medium">Sample day (Day 2)</span> — Nutrition, workout, performance principle, and tracking — scroll to explore
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
   <!-- Accent divider -->
   <div class="accent-line w-full"></div>
 
@@ -758,8 +822,85 @@
   </section>
 
 
+  <!-- ═══════════════════════════════════ REVIEWS ═══════════════════════════════════ -->
+  <section class="relative py-16 md:py-20">
+    <div class="max-w-4xl mx-auto px-5">
+
+      <div class="text-center mb-14">
+        <div class="reveal">
+          <span class="tag text-xs font-medium tracking-widest uppercase px-3 py-1 rounded-full">
+            Real Results
+          </span>
+        </div>
+        <h2 class="reveal reveal-delay-1 font-serif text-4xl md:text-5xl mt-6 mb-4 leading-tight">
+          What users are <span class="italic text-ember">saying</span>
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6 max-w-3xl mx-auto">
+        <!-- Review 1: Vanessa -->
+        <div class="reveal pillar-card rounded-2xl p-8 relative overflow-hidden">
+          <div class="absolute top-0 left-0 w-full h-[2px] bg-gradient-to-r from-transparent via-ember/30 to-transparent"></div>
+          <div class="flex items-center gap-1 mb-4">
+            <svg class="w-4 h-4 text-ember" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="w-4 h-4 text-ember" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="w-4 h-4 text-ember" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="w-4 h-4 text-ember" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="w-4 h-4 text-ember" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+          </div>
+          <p class="text-[15px] text-cloud/90 leading-relaxed mb-5">
+            "Bought this skeptical but it's legit. The tracking piece is what made it click — turns out I wasn't eating nearly enough protein. Fixed that, energy got way better within like 3 days. Notion template is clean and easy to use. Actually sustainable unlike the 50 other things I've tried."
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-full bg-[#C97B7B] flex items-center justify-center text-white text-xs font-bold">V</div>
+            <div>
+              <span class="text-cream text-sm font-medium">Vanessa</span>
+              <span class="text-mist text-xs ml-1.5">Verified buyer</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2: Emily -->
+        <div class="reveal reveal-delay-1 pillar-card rounded-2xl p-8 relative overflow-hidden">
+          <div class="absolute top-0 left-0 w-full h-[2px] bg-gradient-to-r from-transparent via-ember/30 to-transparent"></div>
+          <div class="flex items-center gap-1 mb-4">
+            <svg class="w-4 h-4 text-ember" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="w-4 h-4 text-ember" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="w-4 h-4 text-ember" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="w-4 h-4 text-ember" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            <svg class="w-4 h-4 text-ember" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+          </div>
+          <p class="text-[15px] text-cloud/90 leading-relaxed mb-5">
+            "This is what I needed. No BS, just a solid system. The hand portion thing seemed too simple at first but it actually works when you're traveling constantly. Workouts are quick and I'm noticing real strength gains. My energy doesn't crash at 2pm anymore. Worth it."
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-full bg-deep flex items-center justify-center text-white text-xs font-bold">E</div>
+            <div>
+              <span class="text-cream text-sm font-medium">Emily</span>
+              <span class="text-mist text-xs ml-1.5">Verified buyer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rating summary -->
+      <div class="reveal text-center mt-10">
+        <div class="flex items-center justify-center gap-1.5 mb-2">
+          <svg class="w-5 h-5 text-ember" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+          <svg class="w-5 h-5 text-ember" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+          <svg class="w-5 h-5 text-ember" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+          <svg class="w-5 h-5 text-ember" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+          <svg class="w-5 h-5 text-ember" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+        </div>
+        <p class="text-sm text-mist">5.0 average from verified buyers on Gumroad</p>
+      </div>
+
+    </div>
+  </section>
+
+
   <!-- ═══════════════════════════════════ FAQ ═══════════════════════════════════ -->
-  <section id="faq" class="relative py-24 md:py-32">
+  <section id="faq" class="relative py-16 md:py-20">
     <div class="max-w-3xl mx-auto px-5">
 
       <div class="text-center mb-14">
@@ -987,6 +1128,25 @@
     }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
 
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Template preview tabs
+    function showPreview(index) {
+      document.querySelectorAll('.preview-img').forEach(img => img.classList.add('hidden'));
+      document.querySelectorAll('.preview-img').forEach(img => img.classList.remove('block'));
+      document.querySelectorAll('.preview-caption').forEach(cap => cap.classList.add('hidden'));
+      document.querySelectorAll('.preview-tab').forEach(tab => {
+        tab.classList.remove('active', 'border-ember', 'text-ember');
+        tab.classList.add('border-ash', 'text-mist');
+      });
+
+      document.getElementById('preview-img-' + index).classList.remove('hidden');
+      document.getElementById('preview-img-' + index).classList.add('block');
+      document.getElementById('preview-caption-' + index).classList.remove('hidden');
+
+      const activeTab = document.getElementById('prev-tab-' + index);
+      activeTab.classList.add('active', 'border-ember', 'text-ember');
+      activeTab.classList.remove('border-ash', 'text-mist');
+    }
 
     // FAQ accordion
     function toggleFaq(item) {
